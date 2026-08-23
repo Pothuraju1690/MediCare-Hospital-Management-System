@@ -1,0 +1,4 @@
+id,patient_id,doctor_id,date,time,status
+3,103,2,2026-08-21,20:30:00,Booked
+5,100,2,2026-08-22,20:00:00,Booked
+4,104,9,2026-08-24,18:00:00,Booked
